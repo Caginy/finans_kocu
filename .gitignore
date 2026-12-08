@@ -1,0 +1,6 @@
+.venv/
+ekstreler/
+*.pdf
+islemler*.csv
+rapor.json
+__pycache__/
